@@ -1,0 +1,57 @@
+.painel-lote {
+    max-width: 360px;
+    margin: 2rem auto;
+    font-family: sans-serif;
+}
+
+.display {
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.display.normal {
+    background: #dbeafe;
+    color: #1e3a8a;
+}
+
+.display.alerta {
+    background: #fde68a;
+    color: #92400e;
+}
+
+.display.completo {
+    background: #dc2626;
+    color: #fff;
+}
+
+.valor {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.badge {
+    display: inline-block;
+    margin-top: .5rem;
+    padding: .25rem .75rem;
+    background: #fff;
+    color: #dc2626;
+    border-radius: 999px;
+    font-weight: bold;
+}
+
+.campo-passo {
+    display: block;
+    margin-top: 1rem;
+}
+
+.acoes {
+    display: flex;
+    gap: .5rem;
+    margin: 1rem 0;
+}
+
+button:disabled {
+    opacity: .4;
+    cursor: not-allowed;
+}
